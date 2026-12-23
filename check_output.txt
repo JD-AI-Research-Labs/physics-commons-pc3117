@@ -1,0 +1,5 @@
+Exact rational Taylor checks of t exp(t) Q_m(t)
+Fillings: 1 2 3 4 5 6 8 10 12 16
+Equations (4) and (5) agree through degree 32 at every tested filling.
+All tested leading terms are 2 m^2 t^2.
+The proof for all fillings and positive frequencies is analytic.
